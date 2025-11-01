@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+:root{
+  --heading-xl:3.8rem;
+  --heading-sm:1.3rem;
+  --weight-l:400;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  text-align: center;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+main{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 0.5rem;
+  gap: 2rem;
+}
+
+main #homeSection{
+   width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  gap: 1rem;
+}
+
+main #homeSection .heading{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+main #homeSection .heading span{
+  line-height: 4rem;
+  font-size: var(--heading-xl);
+ font-family: "Archivo Black", sans-serif;
+}
+
+main #homeSection .heading span #love{
+  font-size: 3rem;
+}
+
+main #homeSection .mainPara{
+  font-size: var(--heading-sm);
+  font-weight: var(--weight-l);
+  line-height: 2rem;
+}
+
+main #homeSection .buttons{
+  width: 100%;
+  padding: 0.5rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+main #homeSection .buttons .btn{
+  width: 100%;
+  font-size: 1.1rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  border: 1px solid gray;
+  padding: 1rem 0;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+main #homeSection .buttons .get{
+  color: #fff;
+  background-color: #a034f6;
+  border: none;
+}
+
+main #homeSection video{
+  width: 100%;
+  border-radius: 1rem;
+}
+
+
+
+
+
