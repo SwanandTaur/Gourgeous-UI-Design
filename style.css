@@ -1,9 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
-:root{
-  --heading-xl:3.8rem;
-  --heading-sm:1.3rem;
-  --weight-l:400;
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap");
+:root {
+  --heading-xl: 3.8rem;
+  --heading-l: 2rem;
+  --heading-sm: 1.3rem;
+  --weight-l: 400;
 }
 * {
   margin: 0;
@@ -23,7 +24,7 @@ body {
   gap: 2rem;
 }
 
-main{
+main {
   width: 100%;
   display: flex;
   flex-direction: column;
@@ -32,8 +33,8 @@ main{
   gap: 2rem;
 }
 
-main #homeSection{
-   width: 100%;
+main #homeSection {
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -41,30 +42,30 @@ main #homeSection{
   gap: 1rem;
 }
 
-main #homeSection .heading{
+main #homeSection .heading {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
 }
 
-main #homeSection .heading span{
+main #homeSection .heading span {
   line-height: 4rem;
   font-size: var(--heading-xl);
- font-family: "Archivo Black", sans-serif;
+  font-family: "Archivo Black", sans-serif;
 }
 
-main #homeSection .heading span #love{
+main #homeSection .heading span #love {
   font-size: 3rem;
 }
 
-main #homeSection .mainPara{
+main #homeSection .mainPara {
   font-size: var(--heading-sm);
   font-weight: var(--weight-l);
   line-height: 2rem;
 }
 
-main #homeSection .buttons{
+main #homeSection .buttons {
   width: 100%;
   padding: 0.5rem 0;
   display: flex;
@@ -74,7 +75,7 @@ main #homeSection .buttons{
   gap: 1rem;
 }
 
-main #homeSection .buttons .btn{
+main #homeSection .buttons .btn {
   width: 100%;
   font-size: 1.1rem;
   font-weight: 500;
@@ -88,18 +89,42 @@ main #homeSection .buttons .btn{
   cursor: pointer;
 }
 
-main #homeSection .buttons .get{
+main #homeSection .buttons .get {
   color: #fff;
   background-color: #a034f6;
   border: none;
 }
 
-main #homeSection video{
+main #homeSection video {
   width: 100%;
   border-radius: 1rem;
 }
 
+main #aboutSection {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  gap: 1rem;
+}
 
+main #aboutSection .aboutHeading{
+  font-size: var(--heading-l);
+  text-align: start;
+}
 
+main #aboutSection .aboutHeading span{
+  font-weight: 1000;
+}
 
+main #aboutSection .aboutHeading span:nth-child(2){
+  color: #ff6375;
+}
+main #aboutSection .aboutHeading span:nth-child(3){
+  color:#fda801;
+}
+main #aboutSection .aboutHeading span:nth-child(5){
+  color: #01b4a9;
+}
 
