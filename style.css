@@ -116,6 +116,7 @@ main #aboutSection .aboutHeading{
 
 main #aboutSection .aboutHeading span{
   font-weight: 1000;
+  line-height: 2rem;
 }
 
 main #aboutSection .aboutHeading span:nth-child(2){
@@ -127,4 +128,11 @@ main #aboutSection .aboutHeading span:nth-child(3){
 main #aboutSection .aboutHeading span:nth-child(5){
   color: #01b4a9;
 }
+main #aboutSection .aboutHeading span:nth-child(7){
+  font-size: 2.3rem;
+}
+
+/* main #aboutSection .services #elevate{
+
+} */
 
